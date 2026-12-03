@@ -8,7 +8,6 @@ A small, client-side Minecraft autoclicker.
 - The hotkey is a normal Minecraft key bind: **Options → Controls → Key Binds → Auto Clicker**.
 - Choose whether the autoclicker emulates the **left** or **right** mouse button.
 - Settings are saved to `config/autoclicker.json` and survive a restart.
-- Toggling shows a short action-bar message.
 
 ## Commands
 
