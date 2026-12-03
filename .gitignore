@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+
+# Keep the Gradle wrapper jar (needed for ./gradlew to work)
+!gradle/wrapper/gradle-wrapper.jar
+
+# Compiled and packaged output
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+out/
+bin/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+
+# Local config and secrets
+local.properties
+.env
+*.env
+*.keystore
+*.jks
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,17 @@
+{
+  "key.categories.autoclicker": "Auto Clicker",
+  "key.autoclicker.toggle": "Toggle Auto Clicker",
+
+  "autoclicker.toggle.on": "Auto Clicker: ON",
+  "autoclicker.toggle.off": "Auto Clicker: OFF",
+  "autoclicker.state.on": "enabled",
+  "autoclicker.state.off": "disabled",
+
+  "commands.autoclicker.status": "Auto Clicker: %s button, %s CPS (%s)",
+  "commands.autoclicker.usage": "Use /ac button <left|right> or /ac speed <1-500>",
+  "commands.autoclicker.button.current": "Auto Clicker button: %s",
+  "commands.autoclicker.button.set": "Auto Clicker button set to %s",
+  "commands.autoclicker.button.invalid": "Unknown button \"%s\". Use \"left\" or \"right\".",
+  "commands.autoclicker.speed.current": "Auto Clicker speed: %s CPS",
+  "commands.autoclicker.speed.set": "Auto Clicker speed set to %s CPS"
+}

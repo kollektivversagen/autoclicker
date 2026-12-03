@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "autoclicker"
+version = "1.0.0"
+displayName = "Auto Clicker"
+authors = "Auto Clicker contributors"
+description = '''
+A small client-side autoclicker.
+
+Press the configurable toggle key (Options > Controls > Key Binds) to start or stop
+clicking. Use /ac button <left|right> to choose which mouse button is clicked and
+/ac speed <1-500> to set the clicks per second.
+'''
+
+[[dependencies.autoclicker]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.autoclicker]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
